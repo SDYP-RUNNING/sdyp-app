@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; --navy:#12365a; --blue:#236da8; --ink:#172b3d; --muted:#607184; --paper:#f3f7fb; }
+body { margin:0; font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--paper); color:var(--ink); }
+.top { display:flex; align-items:center; gap:13px; padding:22px max(20px,calc((100vw - 760px)/2)); background:white; box-shadow:0 2px 12px #102a4310; }
+.brand-mark { width:52px; height:52px; border-radius:15px; display:grid; place-items:center; background:var(--navy); color:white; font-weight:800; letter-spacing:.5px; }
+.eyebrow { margin:0 0 4px; color:var(--blue); font-size:.75rem; font-weight:750; letter-spacing:.04em; }
+h1 { margin:0; font-size:1.15rem; }
+main { width:min(760px,calc(100% - 32px)); margin:24px auto 36px; }
+.welcome { padding:28px; border-radius:24px; color:white; background:linear-gradient(135deg,#12365a,#2479ad); box-shadow:0 12px 30px #12365a25; }
+.shoe { font-size:2rem; margin-bottom:14px; }
+.light { color:#cfe7fa; }
+.welcome h2 { font-size:2rem; margin:4px 0 8px; }
+.welcome p:last-child { margin:0; max-width:480px; line-height:1.55; color:#e7f2fb; }
+.menu { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:16px; }
+.tile { display:flex; flex-direction:column; align-items:flex-start; min-height:220px; padding:22px; background:white; border:1px solid #e1eaf2; border-radius:20px; text-decoration:none; color:inherit; box-shadow:0 5px 18px #102a4308; }
+.tile-icon { font-size:1.7rem; margin-bottom:14px; }
+.tile-title { font-size:1.15rem; font-weight:800; }
+.tile-copy { color:var(--muted); line-height:1.5; font-size:.92rem; margin-top:7px; }
+.tile-action { display:inline-block; margin-top:auto; padding-top:18px; color:var(--blue); font-weight:750; text-decoration:none; }
+.secondary-link { margin-top:10px; font-size:.88rem; color:var(--muted); text-decoration:underline; }
+.hint { color:var(--muted); font-size:.85rem; line-height:1.5; text-align:center; margin:20px 10px; }
+footer { display:flex; justify-content:space-between; gap:12px; padding:18px max(20px,calc((100vw - 760px)/2)); color:var(--muted); background:white; font-size:.82rem; }
+footer a { color:var(--blue); }
+@media (max-width:560px) { .menu { grid-template-columns:1fr; } .tile { min-height:190px; } .welcome { padding:24px; } .welcome h2 { font-size:1.75rem; } footer { flex-direction:column; } }

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#12365a"/>
+<path d="M92 310c65-6 97-40 133-103 16-28 37-41 64-37l56 9c18 3 28 15 26 31-2 17-17 26-35 23l-43-6c-13-2-22 4-29 17-36 66-88 118-172 128-18 2-31-10-32-27-1-18 12-33 32-35z" fill="#fff"/>
+<circle cx="345" cy="112" r="34" fill="#77c7f2"/>
+<text x="256" y="425" text-anchor="middle" font-family="Arial,sans-serif" font-size="66" font-weight="800" fill="#fff">ΣΔΥΠ</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "name": "SDYP Running App",
+  "short_name": "SDYP",
+  "description": "Νέα και επικοινωνία του Συλλόγου Δρομέων Υγείας Πειραιά",
+  "lang": "el",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7fb",
+  "theme_color": "#12365a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

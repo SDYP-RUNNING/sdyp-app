@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12365a">
+  <meta name="description" content="Η επίσημη εφαρμογή του Συλλόγου Δρομέων Υγείας Πειραιά.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>SDYP Running App</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand-mark" aria-hidden="true">ΣΔΥΠ</div>
+    <div>
+      <p class="eyebrow">Σύλλογος Δρομέων Υγείας Πειραιά</p>
+      <h1>SDYP Running App</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <div class="shoe" aria-hidden="true">🏃</div>
+      <p class="eyebrow light">Καλώς ήρθατε</p>
+      <h2>Τρέχουμε μαζί.</h2>
+      <p>Μείνετε ενημερωμένοι για τα νέα και τις δραστηριότητες του ΣΔΥΠ.</p>
+    </section>
+
+    <section class="menu" aria-label="Κεντρικό μενού">
+      <a class="tile news" href="https://www.sdyp.gr/ta-nea-mas/" target="_blank" rel="noopener">
+        <span class="tile-icon" aria-hidden="true">📰</span>
+        <span class="tile-title">Νέα ΣΔΥΠ</span>
+        <span class="tile-copy">Ανακοινώσεις, νέα και δραστηριότητες του Συλλόγου.</span>
+        <span class="tile-action">Δες τα νέα ↗</span>
+      </a>
+
+      <section class="tile contact" id="contact">
+        <span class="tile-icon" aria-hidden="true">✉️</span>
+        <span class="tile-title">Επικοινωνία</span>
+        <span class="tile-copy">Επικοινωνήστε με τον Σύλλογο Δρομέων Υγείας Πειραιά.</span>
+        <a class="tile-action" href="mailto:info@sdyp.gr">Στείλτε email ↗</a>
+        <a class="secondary-link" href="https://www.sdyp.gr/" target="_blank" rel="noopener">Επίσημη ιστοσελίδα</a>
+      </section>
+    </section>
+
+    <p class="hint">Μπορείτε να προσθέσετε την εφαρμογή στην αρχική οθόνη του κινητού σας από το μενού του browser.</p>
+  </main>
+
+  <footer>
+    <span>© Σύλλογος Δρομέων Υγείας Πειραιά</span>
+    <a href="https://www.sdyp.gr/" target="_blank" rel="noopener">sdyp.gr</a>
+  </footer>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
