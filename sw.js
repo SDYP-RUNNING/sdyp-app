@@ -1,5 +1,5 @@
 
-const CACHE = "sdyp-app-v2";
+const CACHE = "sdyp-app-v3";
 const ASSETS = [
   "./",
   "./index.html",
